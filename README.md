@@ -80,4 +80,3 @@ This project demonstrates the use of:
 
 **Krishna Verma**
 
-GitHub: https://github.com/v-Krishna06
